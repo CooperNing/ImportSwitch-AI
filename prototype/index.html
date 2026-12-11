@@ -243,7 +243,10 @@ function render(){buildPills();const d=DATA[hs];$('catNote').hidden=!d.note;$('c
   let flag='Stay',color='var(--bad)',why='Pick at least one alternative to compare.',sav='—',be='—',beL='';
   if(rows.length){const b=rows[0];const beT=q[cur].fob>0?((b.tot/qty-q[cur].frt)/q[cur].fob-1-feeOf(cur))*100:0;flag=b.flag;color=b.flag==='Switch'?'var(--good)':b.flag==='Renegotiate'?'var(--warn)':'var(--bad)';
     sav=(b.pct>=0?'':'−')+fmt0(Math.abs(ctot-b.tot));be=beT.toFixed(1)+'%';beL=`tariff on ${cur} at which ${b.n} ties (today ${c.tariff2026.toFixed(1)}%)`;
-    if(b.flag==='Switch')why=`${b.n} is your best alternative: ${b.pct.toFixed(1)}% cheaper on this order (${fmt0(ctot-b.tot)} after switching cost). ${cur} wins back the order only if its tariff falls below ${beT.toFixed(1)}%.`;
+    // FOB the current supplier would have to quote, at today's tariff, to tie the best alternative
+    const needFob=Math.max(0,(b.tot/qty-q[cur].frt)/(1+c.tariff2026/100+feeOf(cur))),cut=q[cur].fob>0?(1-needFob/q[cur].fob)*100:0;
+    if(beT<0){be='None';beL=`no tariff level on ${cur} closes the gap: even at 0% it costs more than ${b.n} (today ${c.tariff2026.toFixed(1)}%)`;}
+    if(b.flag==='Switch')why=`${b.n} is your best alternative: ${b.pct.toFixed(1)}% cheaper on this order (${fmt0(ctot-b.tot)} after switching cost). ${beT>=0?`${cur} wins back the order only if its tariff falls below ${beT.toFixed(1)}%.`:`Even a 0% tariff on ${cur} would not win the order back: its supplier would have to cut the FOB price by ${cut.toFixed(1)}% (to ${fmt(needFob)}) at today’s tariff.`}`;
     else if(b.flag==='Renegotiate')why=`${b.n} is within ${opt.thr}% of ${cur} (${b.pct>=0?b.n+' ahead':cur+' ahead'} by ${Math.abs(b.pct).toFixed(1)}%). Take the ${b.n} quote to your ${cur} supplier before paying switching costs; a ${Math.abs(beT-c.tariff2026).toFixed(1)}-point tariff move flips it.`;
     else why=`${cur} still lands ${Math.abs(b.pct).toFixed(1)}% cheaper than the best alternative (${b.n}). Switching pays only if the tariff on ${cur} rises above ${beT.toFixed(1)}%${rows.length>1?' or another quote improves':''}.`;}
   $('flag').textContent=flag;$('dot').style.background=color;$('why').textContent=why;$('savings').textContent=sav;$('savings').style.color=sav.startsWith('−')?'var(--bad)':'var(--good)';$('breakeven').textContent=be;$('beLbl').textContent=beL;
@@ -289,15 +292,15 @@ function drawChart(){const d=DATA[hs];const c=O(cur);const qty=Math.max(1,+$('qt
   svg.innerHTML=g;
   $('xoLegend').innerHTML=all.map(n=>`<span><i style="background:${colOf[n]}"></i>${n}${n===cur?' (current)':''}${n===xo?' · on x-axis':''}</span>`).join('');
   if(be==null)$('xoTitle').textContent='';
-  else if(xo===cur)$('xoTitle').textContent=be>t0?`${cur} stays cheapest until its tariff passes ${be.toFixed(1)}% (now ${t0.toFixed(1)}%)`:`${ref.n} is cheaper; ${cur} would need its tariff below ${be.toFixed(1)}% (now ${t0.toFixed(1)}%)`;
-  else $('xoTitle').textContent=be>t0?`${xo} beats ${cur} until its tariff passes ${be.toFixed(1)}% (now ${t0.toFixed(1)}%)`:`${xo} would need its tariff below ${be.toFixed(1)}% to beat ${cur} (now ${t0.toFixed(1)}%)`;
+  else if(xo===cur)$('xoTitle').textContent=be>t0?`${cur} stays cheapest until its tariff passes ${be.toFixed(1)}% (now ${t0.toFixed(1)}%)`:(be<0?`Even at 0% tariff, ${cur} stays dearer than ${ref.n} (now ${t0.toFixed(1)}%)`:`${ref.n} is cheaper; ${cur} would need its tariff below ${be.toFixed(1)}% (now ${t0.toFixed(1)}%)`);
+  else $('xoTitle').textContent=be>t0?`${xo} beats ${cur} until its tariff passes ${be.toFixed(1)}% (now ${t0.toFixed(1)}%)`:(be<0?`Even at 0% tariff, ${xo} stays dearer than ${cur} (now ${t0.toFixed(1)}%)`:`${xo} would need its tariff below ${be.toFixed(1)}% to beat ${cur} (now ${t0.toFixed(1)}%)`);
   const simc=calc({tariff:sim});const changed=all.some(n=>Math.abs(tar(n)-O(n).tariff2026)>0.01);
   $('simout').textContent=simc.bestAlternative?`${changed?'Simulated':'Base'} tariffs: ${simc.flag}. Best alternative ${simc.bestAlternative} is ${Math.abs(simc.alternatives[0].vsCurrentPct).toFixed(1)}% ${simc.alternatives[0].vsCurrentPct>=0?'cheaper':'dearer'} than ${cur} on this order (${fmt0(Math.abs(simc.current.orderTotal-simc.alternatives[0].orderTotal))}).`:'';
   // suggested selling price at target margin
   const m=(+$('margin').value||30)/100;$('mVal').textContent=Math.round(m*100)+'%';
   const cl=landed(q[cur].fob,q[cur].frt,c.tariff2026,cur);$('pCurLbl').textContent=cur;$('pCur').textContent=fmt(cl/(1-m));const ba=calc().alternatives[0];$('pAltLbl').textContent=ba?ba.origin:'—';$('pAlt').textContent=ba?fmt(ba.landedPerUnit/(1-m)):'—';}
 $('margin').oninput=drawChart;
-$('curSel').onchange=e=>{cur=e.target.value;xo=null;alts=alts.filter(x=>x!==cur);buildStep2();render();};
+$('curSel').onchange=e=>{const old=cur;cur=e.target.value;xo=null;const i=alts.indexOf(cur);if(i>=0)alts[i]=old;buildStep2();render();};
 $('curFob').oninput=e=>{q[cur].fob=+e.target.value||0;render();};
 $('curFrt').oninput=e=>{q[cur].frt=+e.target.value||0;render();};
 $('qty').oninput=render;
@@ -312,7 +315,7 @@ function calc(ov={}){const d=DATA[hs];const qty=Math.max(1,ov.qty??(+$('qty').va
 function scenarioText(){const c=calc();const d=DATA[hs];const tb=n=>{const o=O(n);return d.tsrc==='hs6'?`${n}: tariff ${o.tariff2026.toFixed(1)}% (MFN ${o.mfn}% + additional ${o.extra2026}% under the duties in force since 2026-07-24), 2024 market average FOB $${o.fob}/unit, U.S. import share ${o.share}%`:`${n}: 2025 effective duty paid ${o.tariff2026.toFixed(1)}% of customs value (USITC DataWeb, actual duties collected), 2025 average customs value $${o.fob}/unit, U.S. import share ${o.share}%`;};
   return `You are ImportSwitch Assistant, helping a small U.S. importer decide whether a tariff change should change their supplier country. Answer in the language the user writes in. Be concrete and brief: under 150 words unless asked for detail. Explain any term you use in one plain sentence (break-even tariff = the tariff rate on the current origin at which the best alternative would cost exactly the same for this order). Use only the numbers below or the whatIf tool; never invent tariff rates, and say when something is outside the data. Remind, when relevant, that switching also depends on capacity, quality, lead time, minimum order, compliance (AD/CVD orders, rules of origin) and the one-time cost of qualifying a new supplier.
 
-Definitions: landed cost per unit = FOB quote × (1 + tariff + customs fees) + freight and insurance per unit. Customs fees ${opt.fees?'are included: MPF 0.3464% + HMF 0.125% of FOB, waived for Mexico and Canada':'are switched off by the user'}. Order total for an alternative includes the one-time switching cost. Flag rule: Switch if the best alternative is more than ${opt.thr}% cheaper than the current origin on this order; Renegotiate if within ${opt.thr}% either way (use the alternative quote as leverage); Stay if the current origin is more than 3% cheaper.
+Definitions: landed cost per unit = FOB quote × (1 + tariff + customs fees) + freight and insurance per unit. Customs fees ${opt.fees?'are included: MPF 0.3464% + HMF 0.125% of FOB, waived for Mexico and Canada':'are switched off by the user'}. Order total for an alternative includes the one-time switching cost. A negative break-even tariff means the current origin costs more even at a 0% tariff, so only a lower FOB quote can win the order back; say that instead of quoting a negative tariff. Flag rule: Switch if the best alternative is more than ${opt.thr}% cheaper than the current origin on this order; Renegotiate if within ${opt.thr}% either way (use the alternative quote as leverage); Stay if the current origin is more than 3% cheaper.
 
 Current scenario (JSON): ${JSON.stringify(c)}
 
