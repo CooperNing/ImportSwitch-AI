@@ -1,0 +1,881 @@
+{
+ "610910": {
+  "name": "Cotton T-shirts",
+  "unit": "unit",
+  "origins": [
+   {
+    "country": "Dominican Rep.",
+    "share": 5.9,
+    "fob": 1.29,
+    "freight": 0.09,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Haiti",
+    "share": 4.1,
+    "fob": 1.35,
+    "freight": 0.08,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Pakistan",
+    "share": 3.1,
+    "fob": 1.45,
+    "freight": 0.08,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "China",
+    "share": 6.3,
+    "fob": 1.55,
+    "freight": 0.1,
+    "mfn": 16.5,
+    "extra2026": 20.0,
+    "tariff2026": 36.5,
+    "tariff2024": 24.0
+   },
+   {
+    "country": "Bangladesh",
+    "share": 10.9,
+    "fob": 1.6,
+    "freight": 0.08,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Nicaragua",
+    "share": 12.6,
+    "fob": 1.7,
+    "freight": 0.04,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "El Salvador",
+    "share": 5.0,
+    "fob": 1.79,
+    "freight": 0.04,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "India",
+    "share": 8.7,
+    "fob": 1.88,
+    "freight": 0.09,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Honduras",
+    "share": 10.5,
+    "fob": 1.99,
+    "freight": 0.04,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Mexico",
+    "share": 6.1,
+    "fob": 2.56,
+    "freight": 0.01,
+    "mfn": 16.5,
+    "extra2026": 0.0,
+    "tariff2026": 16.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Guatemala",
+    "share": 6.0,
+    "fob": 2.67,
+    "freight": 0.06,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Viet Nam",
+    "share": 6.4,
+    "fob": 2.64,
+    "freight": 0.09,
+    "mfn": 16.5,
+    "extra2026": 12.5,
+    "tariff2026": 29.0,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Peru",
+    "share": 4.3,
+    "fob": 6.36,
+    "freight": 0.13,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   }
+  ],
+  "industry": "Apparel",
+  "tsrc": "hs6"
+ },
+ "611020": {
+  "name": "Cotton sweaters & pullovers",
+  "unit": "unit",
+  "origins": [
+   {
+    "country": "Nicaragua",
+    "share": 3.3,
+    "fob": 2.53,
+    "freight": 0.06,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Honduras",
+    "share": 5.5,
+    "fob": 3.24,
+    "freight": 0.07,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Bangladesh",
+    "share": 7.2,
+    "fob": 3.71,
+    "freight": 0.2,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Pakistan",
+    "share": 5.8,
+    "fob": 3.74,
+    "freight": 0.25,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Guatemala",
+    "share": 5.4,
+    "fob": 3.95,
+    "freight": 0.09,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "China",
+    "share": 14.1,
+    "fob": 4.13,
+    "freight": 0.23,
+    "mfn": 16.5,
+    "extra2026": 20.0,
+    "tariff2026": 36.5,
+    "tariff2024": 24.0
+   },
+   {
+    "country": "Indonesia",
+    "share": 6.2,
+    "fob": 4.4,
+    "freight": 0.2,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "India",
+    "share": 5.8,
+    "fob": 4.5,
+    "freight": 0.2,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Viet Nam",
+    "share": 19.0,
+    "fob": 4.62,
+    "freight": 0.18,
+    "mfn": 16.5,
+    "extra2026": 12.5,
+    "tariff2026": 29.0,
+    "tariff2024": 16.5
+   },
+   {
+    "country": "Cambodia",
+    "share": 8.9,
+    "fob": 6.02,
+    "freight": 0.23,
+    "mfn": 16.5,
+    "extra2026": 10.0,
+    "tariff2026": 26.5,
+    "tariff2024": 16.5
+   }
+  ],
+  "industry": "Apparel",
+  "tsrc": "hs6"
+ },
+ "640399": {
+  "name": "Leather footwear (other)",
+  "unit": "pair",
+  "origins": [
+   {
+    "country": "China",
+    "share": 18.9,
+    "fob": 15.87,
+    "freight": 0.59,
+    "mfn": 8.5,
+    "extra2026": 20.0,
+    "tariff2026": 28.5,
+    "tariff2024": 16.0
+   },
+   {
+    "country": "Indonesia",
+    "share": 14.0,
+    "fob": 16.52,
+    "freight": 0.56,
+    "mfn": 8.5,
+    "extra2026": 10.0,
+    "tariff2026": 18.5,
+    "tariff2024": 8.5
+   },
+   {
+    "country": "India",
+    "share": 3.6,
+    "fob": 16.57,
+    "freight": 0.75,
+    "mfn": 8.5,
+    "extra2026": 10.0,
+    "tariff2026": 18.5,
+    "tariff2024": 8.5
+   },
+   {
+    "country": "Viet Nam",
+    "share": 39.0,
+    "fob": 18.49,
+    "freight": 0.6,
+    "mfn": 8.5,
+    "extra2026": 12.5,
+    "tariff2026": 21.0,
+    "tariff2024": 8.5
+   },
+   {
+    "country": "Germany",
+    "share": 3.5,
+    "fob": 42.06,
+    "freight": 1.22,
+    "mfn": 8.5,
+    "extra2026": 1.5,
+    "tariff2026": 10.0,
+    "tariff2024": 8.5
+   },
+   {
+    "country": "Italy",
+    "share": 9.2,
+    "fob": 131.46,
+    "freight": 3.73,
+    "mfn": 8.5,
+    "extra2026": 1.5,
+    "tariff2026": 10.0,
+    "tariff2024": 8.5
+   }
+  ],
+  "industry": "Footwear",
+  "tsrc": "hs6"
+ },
+ "610462": {
+  "name": "Women's knit cotton trousers",
+  "unit": "unit",
+  "origins": [
+   {
+    "country": "Nicaragua",
+    "share": 3.3,
+    "fob": 2.74,
+    "freight": 0.09,
+    "mfn": 14.9,
+    "extra2026": 10.0,
+    "tariff2026": 24.9,
+    "tariff2024": 14.9
+   },
+   {
+    "country": "China",
+    "share": 10.6,
+    "fob": 2.69,
+    "freight": 0.18,
+    "mfn": 14.9,
+    "extra2026": 20.0,
+    "tariff2026": 34.9,
+    "tariff2024": 22.4
+   },
+   {
+    "country": "Indonesia",
+    "share": 12.8,
+    "fob": 2.86,
+    "freight": 0.13,
+    "mfn": 14.9,
+    "extra2026": 10.0,
+    "tariff2026": 24.9,
+    "tariff2024": 14.9
+   },
+   {
+    "country": "Bangladesh",
+    "share": 6.6,
+    "fob": 2.86,
+    "freight": 0.17,
+    "mfn": 14.9,
+    "extra2026": 10.0,
+    "tariff2026": 24.9,
+    "tariff2024": 14.9
+   },
+   {
+    "country": "India",
+    "share": 5.8,
+    "fob": 3.16,
+    "freight": 0.14,
+    "mfn": 14.9,
+    "extra2026": 10.0,
+    "tariff2026": 24.9,
+    "tariff2024": 14.9
+   },
+   {
+    "country": "Viet Nam",
+    "share": 30.4,
+    "fob": 3.34,
+    "freight": 0.16,
+    "mfn": 14.9,
+    "extra2026": 12.5,
+    "tariff2026": 27.4,
+    "tariff2024": 14.9
+   },
+   {
+    "country": "Cambodia",
+    "share": 8.9,
+    "fob": 4.97,
+    "freight": 0.21,
+    "mfn": 14.9,
+    "extra2026": 10.0,
+    "tariff2026": 24.9,
+    "tariff2024": 14.9
+   }
+  ],
+  "industry": "Apparel",
+  "tsrc": "hs6"
+ },
+ "940350": {
+  "name": "Wooden bedroom furniture",
+  "unit": "unit",
+  "origins": [
+   {
+    "country": "Malaysia",
+    "share": 12.4,
+    "fob": 42.86,
+    "freight": 7.96,
+    "mfn": 0.0,
+    "extra2026": 10.0,
+    "tariff2026": 10.0,
+    "tariff2024": 0.0
+   },
+   {
+    "country": "China",
+    "share": 4.1,
+    "fob": 59.61,
+    "freight": 6.95,
+    "mfn": 0.0,
+    "extra2026": 37.5,
+    "tariff2026": 37.5,
+    "tariff2024": 25.0
+   },
+   {
+    "country": "Italy",
+    "share": 5.0,
+    "fob": 60.7,
+    "freight": 5.91,
+    "mfn": 0.0,
+    "extra2026": 10.0,
+    "tariff2026": 10.0,
+    "tariff2024": 0.0
+   },
+   {
+    "country": "Viet Nam",
+    "share": 55.4,
+    "fob": 105.47,
+    "freight": 14.89,
+    "mfn": 0.0,
+    "extra2026": 12.5,
+    "tariff2026": 12.5,
+    "tariff2024": 0.0
+   },
+   {
+    "country": "Indonesia",
+    "share": 4.8,
+    "fob": 173.14,
+    "freight": 19.68,
+    "mfn": 0.0,
+    "extra2026": 10.0,
+    "tariff2026": 10.0,
+    "tariff2024": 0.0
+   }
+  ],
+  "industry": "Furniture",
+  "tsrc": "hs6",
+  "note": "China is under a U.S. antidumping order on wooden bedroom furniture (case A-570-890). Antidumping duties are not included here, so China's landed cost is understated."
+ },
+ "640391": {
+  "name": "Leather footwear covering the ankle",
+  "unit": "pair",
+  "origins": [
+   {
+    "country": "Indonesia",
+    "share": 11.9,
+    "fob": 19.0,
+    "freight": 0.45,
+    "mfn": 8.5,
+    "extra2026": 10.0,
+    "tariff2026": 18.5,
+    "tariff2024": 8.5
+   },
+   {
+    "country": "India",
+    "share": 3.5,
+    "fob": 22.89,
+    "freight": 1.12,
+    "mfn": 8.5,
+    "extra2026": 10.0,
+    "tariff2026": 18.5,
+    "tariff2024": 8.5
+   },
+   {
+    "country": "China",
+    "share": 26.8,
+    "fob": 26.17,
+    "freight": 0.79,
+    "mfn": 8.5,
+    "extra2026": 20.0,
+    "tariff2026": 28.5,
+    "tariff2024": 16.0
+   },
+   {
+    "country": "Viet Nam",
+    "share": 30.3,
+    "fob": 28.06,
+    "freight": 0.71,
+    "mfn": 8.5,
+    "extra2026": 12.5,
+    "tariff2026": 21.0,
+    "tariff2024": 8.5
+   },
+   {
+    "country": "Bangladesh",
+    "share": 4.1,
+    "fob": 31.98,
+    "freight": 1.07,
+    "mfn": 8.5,
+    "extra2026": 10.0,
+    "tariff2026": 18.5,
+    "tariff2024": 8.5
+   },
+   {
+    "country": "Cambodia",
+    "share": 7.5,
+    "fob": 32.45,
+    "freight": 1.24,
+    "mfn": 8.5,
+    "extra2026": 10.0,
+    "tariff2026": 18.5,
+    "tariff2024": 8.5
+   },
+   {
+    "country": "Mexico",
+    "share": 4.6,
+    "fob": 41.76,
+    "freight": 0.39,
+    "mfn": 8.5,
+    "extra2026": 0.0,
+    "tariff2026": 8.5,
+    "tariff2024": 8.5
+   },
+   {
+    "country": "Italy",
+    "share": 3.9,
+    "fob": 140.41,
+    "freight": 4.09,
+    "mfn": 8.5,
+    "extra2026": 1.5,
+    "tariff2026": 10.0,
+    "tariff2024": 8.5
+   }
+  ],
+  "industry": "Footwear",
+  "tsrc": "hs6"
+ },
+ "8708.99.81": {
+  "name": "Plastic brake hoses",
+  "unit": "unit",
+  "industry": "Automotive parts",
+  "tsrc": "hts10",
+  "origins": [
+   {
+    "country": "Spain",
+    "share": 28.9,
+    "fob": 8.91,
+    "freight": 0.21,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 11.4,
+    "tariff2024": null
+   },
+   {
+    "country": "Mexico",
+    "share": 60.1,
+    "fob": 9.31,
+    "freight": 0.08,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 9.0,
+    "tariff2024": null
+   },
+   {
+    "country": "China",
+    "share": 7.9,
+    "fob": 9.27,
+    "freight": 0.33,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 50.3,
+    "tariff2024": null
+   }
+  ]
+ },
+ "8537.10.91": {
+  "name": "CNC controls for machine tools",
+  "unit": "unit",
+  "industry": "Electronics",
+  "tsrc": "hts10",
+  "origins": [
+   {
+    "country": "China",
+    "share": 4.8,
+    "fob": 3330.44,
+    "freight": 145.28,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 37.6,
+    "tariff2024": null
+   },
+   {
+    "country": "Japan",
+    "share": 22.5,
+    "fob": 3514.85,
+    "freight": 86.68,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 10.8,
+    "tariff2024": null
+   },
+   {
+    "country": "Vietnam",
+    "share": 7.5,
+    "fob": 3570.72,
+    "freight": 56.99,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 20.5,
+    "tariff2024": null
+   },
+   {
+    "country": "Israel",
+    "share": 4.4,
+    "fob": 3581.09,
+    "freight": 53.78,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 17.6,
+    "tariff2024": null
+   },
+   {
+    "country": "Italy",
+    "share": 4.0,
+    "fob": 3623.26,
+    "freight": 70.16,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 8.4,
+    "tariff2024": null
+   },
+   {
+    "country": "France",
+    "share": 6.9,
+    "fob": 3759.48,
+    "freight": 21.62,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 3.7,
+    "tariff2024": null
+   },
+   {
+    "country": "Canada",
+    "share": 9.5,
+    "fob": 4155.41,
+    "freight": 15.68,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 1.2,
+    "tariff2024": null
+   },
+   {
+    "country": "United Kingdom",
+    "share": 4.9,
+    "fob": 4234.16,
+    "freight": 28.68,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 4.8,
+    "tariff2024": null
+   },
+   {
+    "country": "Austria",
+    "share": 5.1,
+    "fob": 4569.27,
+    "freight": 21.84,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 3.8,
+    "tariff2024": null
+   },
+   {
+    "country": "Germany",
+    "share": 16.0,
+    "fob": 4666.53,
+    "freight": 134.58,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 10.8,
+    "tariff2024": null
+   }
+  ]
+ },
+ "8516.90.05": {
+  "name": "Heater and heating-apparatus parts",
+  "unit": "unit",
+  "industry": "Electronics",
+  "tsrc": "hts10",
+  "origins": [
+   {
+    "country": "China",
+    "share": 23.5,
+    "fob": 2.51,
+    "freight": 0.15,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 51.3,
+    "tariff2024": null
+   },
+   {
+    "country": "Mexico",
+    "share": 24.2,
+    "fob": 2.85,
+    "freight": 0.01,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 0.1,
+    "tariff2024": null
+   },
+   {
+    "country": "Canada",
+    "share": 24.9,
+    "fob": 2.92,
+    "freight": 0.01,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 1.2,
+    "tariff2024": null
+   },
+   {
+    "country": "Thailand",
+    "share": 5.8,
+    "fob": 5.54,
+    "freight": 0.28,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 12.9,
+    "tariff2024": null
+   }
+  ]
+ },
+ "8708.10.60": {
+  "name": "Motor-vehicle bumper parts",
+  "unit": "unit",
+  "industry": "Automotive parts",
+  "tsrc": "hts10",
+  "origins": [
+   {
+    "country": "China",
+    "share": 3.5,
+    "fob": 10.59,
+    "freight": 1.28,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 59.9,
+    "tariff2024": null
+   },
+   {
+    "country": "Japan",
+    "share": 6.8,
+    "fob": 12.28,
+    "freight": 1.0,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 17.6,
+    "tariff2024": null
+   },
+   {
+    "country": "Canada",
+    "share": 12.9,
+    "fob": 13.51,
+    "freight": 0.4,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 10.2,
+    "tariff2024": null
+   },
+   {
+    "country": "South Korea",
+    "share": 9.8,
+    "fob": 13.14,
+    "freight": 0.96,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 15.8,
+    "tariff2024": null
+   },
+   {
+    "country": "Mexico",
+    "share": 19.2,
+    "fob": 14.68,
+    "freight": 0.21,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 11.2,
+    "tariff2024": null
+   },
+   {
+    "country": "Taiwan",
+    "share": 31.6,
+    "fob": 32.22,
+    "freight": 3.7,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 17.3,
+    "tariff2024": null
+   },
+   {
+    "country": "Germany",
+    "share": 8.4,
+    "fob": 63.59,
+    "freight": 2.7,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 20.9,
+    "tariff2024": null
+   }
+  ]
+ },
+ "8708.80.60": {
+  "name": "Cast-iron suspension parts",
+  "unit": "kg",
+  "industry": "Automotive parts",
+  "tsrc": "hts10",
+  "origins": [
+   {
+    "country": "Brazil",
+    "share": 5.6,
+    "fob": 2.66,
+    "freight": 0.13,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 5.9,
+    "tariff2024": null
+   },
+   {
+    "country": "South Korea",
+    "share": 47.5,
+    "fob": 2.97,
+    "freight": 0.16,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 10.6,
+    "tariff2024": null
+   },
+   {
+    "country": "China",
+    "share": 18.2,
+    "fob": 2.95,
+    "freight": 0.22,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 56.2,
+    "tariff2024": null
+   },
+   {
+    "country": "Mexico",
+    "share": 4.9,
+    "fob": 3.98,
+    "freight": 0.08,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 9.6,
+    "tariff2024": null
+   },
+   {
+    "country": "Japan",
+    "share": 7.0,
+    "fob": 5.04,
+    "freight": 0.09,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 11.9,
+    "tariff2024": null
+   },
+   {
+    "country": "Turkey",
+    "share": 6.7,
+    "fob": 6.04,
+    "freight": 0.25,
+    "mfn": null,
+    "extra2026": null,
+    "tariff2026": 17.1,
+    "tariff2024": null
+   }
+  ]
+ }
+}
